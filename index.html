@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sadikshya Budhathoki – Developer in Pokhara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F8F8; --ink:#14262C; --muted:#4D646B; --line:#C9D9DC;
+  --lake:#134E5E; --ridge1:#2C7183; --ridge2:#8DB7C0; --gold:#E8A317; --link:#0F5C70;
+  --head:'Bricolage Grotesque','Trebuchet MS',Arial,sans-serif;
+  --text:'Source Sans 3','Segoe UI',Arial,sans-serif;
+  box-sizing:border-box; color-scheme:light;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1B20; --ink:#E5EEF0; --muted:#9FB4BA; --line:#25414A;
+    --lake:#0A2E39; --ridge1:#14596B; --ridge2:#3A7F90; --link:#7CC4D6; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1B20; --ink:#E5EEF0; --muted:#9FB4BA; --line:#25414A;
+  --lake:#0A2E39; --ridge1:#14596B; --ridge2:#3A7F90; --link:#7CC4D6; color-scheme:dark;
+}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--text)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
+.hero{background:var(--lake);color:#F4F8F8;padding:clamp(3rem,9vw,6.5rem) 1.5rem 0}
+.hero-in{max-width:960px;margin:0 auto}
+.hero p.hi{margin:0 0 .75rem;color:#BFD8DE;font-size:1.05rem}
+h1{font:800 clamp(2.6rem,9vw,6rem)/.98 var(--head);letter-spacing:-.03em;margin:0 0 1.25rem}
+.hero p.lead{max-width:34rem;margin:0;font-size:1.2rem;color:#E3EFF2}
+.hero .cta{display:inline-block;margin-top:1.75rem;padding:.7rem 1.2rem;background:var(--gold);color:#1B1400;font-weight:600;text-decoration:none;border-radius:4px}
+.hero .cta:focus-visible{outline-color:#fff}
+.ridge{display:block;width:100%;height:auto;margin-top:2.5rem}
+main{max-width:960px;margin:0 auto;padding:0 1.5rem 4rem}
+section{display:grid;grid-template-columns:180px 1fr;gap:1rem 2.5rem;padding:2.25rem 0;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h2{font:700 1.35rem/1.2 var(--head);margin:0;letter-spacing:-.01em}
+h3{font:700 1.15rem/1.3 var(--head);margin:0 0 .2rem}
+p{margin:0 0 1rem;max-width:40rem}
+.row{padding:0 0 1.5rem;margin:0 0 1.5rem;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 .5rem}
+.row p:last-child{margin-bottom:0}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:.55rem 1.5rem;margin:0}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+.contact a{font:700 clamp(1.15rem,4vw,1.6rem)/1.3 var(--head);word-break:break-all}
+.contact p{margin:.4rem 0}
+footer{max-width:960px;margin:0 auto;padding:0 1.5rem 2.5rem;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){
+  section{grid-template-columns:1fr;gap:.9rem}
+  .skills{grid-template-columns:1fr;gap:.1rem}
+  .skills dd{margin-bottom:.7rem}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <p class="hi">Hello, I’m</p>
+    <h1>Sadikshya Budhathoki</h1>
+    <p class="lead">Computer science student and freelance software developer in Pokhara, Nepal. I build apps and websites, and I like keeping projects organized from first idea to finished product.</p>
+    <a class="cta" href="#contact">Get in touch</a>
+  </div>
+  <svg class="ridge" viewBox="0 0 1200 220" preserveAspectRatio="none" role="img" aria-label="Layered mountain ridge, a nod to the Annapurna range above Pokhara">
+    <path d="M0 220V150L110 90l70 40 120-100 90 80 80-50 130 120 110-90 90 60 100-110 120 130 100-60 80 40v60z" fill="var(--ridge2)"/>
+    <path d="M0 220V180l140-60 90 50 150-90 120 100 110-50 140 80 120-70 130 60 100-40 100 50v60z" fill="var(--ridge1)"/>
+    <path d="M0 220v-20l180-40 160 30 200-45 220 40 200-30 240 35v30z" fill="var(--bg)"/>
+  </svg>
+</header>
+
+<main>
+<section id="about">
+  <h2>About</h2>
+  <div>
+    <p>I’m studying BSc (Hons) Computer Science at Informatics College Pokhara and graduate in 2026. Since 2020 I have worked as a freelance developer, building web projects, a rent-and-buy marketplace app and my own website.</p>
+    <p>I’ve taken part in hackathons, volunteered with the Developers Committee, and picked up new tools quickly each time. I work well on my own, keep my files and deadlines in order, and explain my work clearly to other people.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div>
+    <div class="row">
+      <h3>Rent and buy marketplace app</h3>
+      <p class="meta">Freelance project</p>
+      <p>A marketplace where people can rent or buy items. I planned the features, designed the screens and built it from idea to a working product.</p>
+    </div>
+    <div class="row">
+      <h3>Personal website</h3>
+      <p class="meta">Ongoing</p>
+      <p>The site I design, host and update myself, including the domain and hosting setup.</p>
+    </div>
+    <div class="row">
+      <h3>Web development projects</h3>
+      <p class="meta">2020 to now</p>
+      <p>Several websites delivered on my own, where I managed the tasks, timelines and files from start to finish.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div>
+    <div class="row">
+      <h3>ICP InnoHack</h3>
+      <p class="meta">Hackathon, 2025</p>
+      <p>Worked in a team to build and present a project within a limited time, coordinating tasks and sharing progress updates.</p>
+    </div>
+    <div class="row">
+      <h3>Futurama</h3>
+      <p class="meta">Hackathon, 2025</p>
+      <p>Managed visitors, showcased our project and briefed attendees about it.</p>
+    </div>
+    <div class="row">
+      <h3>Community volunteer, Developers Committee</h3>
+      <p class="meta">2024 to 2026</p>
+      <p>Helped plan and run community activities and events, and kept volunteers and organizers in touch so activities stayed on schedule.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Programming</dt><dd>C#, Java, HTML, CSS, JavaScript</dd>
+    <dt>App development</dt><dd>Dart, Flutter</dd>
+    <dt>Tools</dt><dd>Microsoft Office, Google Workspace</dd>
+    <dt>Working style</dt><dd>Time management, clear written and spoken communication, attention to detail, working independently</dd>
+    <dt>Languages</dt><dd>English (fluent), Nepali (native), Hindi (basic), German (basic)</dd>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div>
+    <div class="row">
+      <h3>BSc (Hons) Computer Science</h3>
+      <p class="meta">Informatics College Pokhara, 2023 to 2026</p>
+      <p>Coursework includes software engineering, logic and problem solving, and curriculum development learning.</p>
+    </div>
+    <div class="row">
+      <h3>Higher secondary school</h3>
+      <p class="meta">Sainik Awashiya Mahavidhyalaya, Pokhara, 2019 to 2021</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <div>
+    <p>I’m open to remote and hybrid roles, internships and freelance work.</p>
+    <p><a href="mailto:budhathokisadikshya19@gmail.com">budhathokisadikshya19@gmail.com</a></p>
+    <p>Phone: <a href="tel:+9779817095506">+977 9817095506</a></p>
+    <p>Based in Pokhara, Gandakī Province, Nepal</p>
+  </div>
+</section>
+</main>
+<footer>© Sadikshya Budhathoki</footer>
+</body>
+</html>
